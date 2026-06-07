@@ -17,9 +17,9 @@ class Documentation extends Model
         return $this->belongsTo(Merchant::class);
     }
     
-    // public function complaints(){
-    //     return $this->hasMany(Complaint::class, 'documentation_id', 'id');
-    // }
+    public function complaint(){
+        return $this->hasOne(Complaint::class);
+    }
     
     public function getVideoAttribute($value){
         if(!$value){

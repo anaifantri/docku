@@ -26,7 +26,6 @@ class DocumentationRequest extends FormRequest
             'user_id' => 'required',
             'merchant_id' => 'required',
             'shipping_number' => 'required|string|unique:documentations,shipping_number,' . $this->route('id'),
-            // 'video' => 'required|file|mimes:mp4,mov,avi,wmv,webm|max:20480',
         ];
     }
 }

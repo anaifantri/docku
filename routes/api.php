@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Api\PasswordResetController;
+use App\Http\Controllers\ComplaintController;
 use App\Http\Controllers\DocumentationController;
 use App\Http\Controllers\LoginController;
 use App\Http\Controllers\LogoutController;
@@ -48,6 +49,13 @@ Route::middleware('auth:sanctum')->group(function () {
         Route::post('/documentations', [DocumentationController::class, 'store']);
         Route::post('/documentations/delete/{id}', [DocumentationController::class, 'destroy']);
         Route::post('/documentations/{id}/edit', [DocumentationController::class, 'update']);
+
+        //Complaint Routes
+        Route::get('/complaints', [ComplaintController::class, 'index']);
+        Route::get('/complaints/{id}', [ComplaintController::class, 'show']);
+        Route::post('/complaints', [ComplaintController::class, 'store']);
+        Route::post('/complaints/delete/{id}', [ComplaintController::class, 'destroy']);
+        Route::post('/complaints/{id}/edit', [ComplaintController::class, 'update']);
     });
 });
 

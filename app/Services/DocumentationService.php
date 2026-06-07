@@ -25,7 +25,7 @@ class DocumentationService
         return $this->DocumentationRepository->getById($id, $fields ?? ['*']);
     }
 
-    public function getByNumber(int $number, array $fields)
+    public function getByNumber(string $number, array $fields)
     {
         return $this->DocumentationRepository->getByNumber($number, $fields ?? ['*']);
     }

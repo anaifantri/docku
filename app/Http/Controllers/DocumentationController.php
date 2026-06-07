@@ -39,7 +39,7 @@ class DocumentationController extends Controller
         }
     }
 
-    public function tracking(int $number){
+    public function tracking(string $number){
         try {
             $fields = ['id', 'shipping_number', 'video', 'user_id', 'merchant_id', 'created_at'];
 

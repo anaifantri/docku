@@ -17,6 +17,10 @@ class Merchant extends Model
         return $this->hasMany(Documentation::class, 'merchant_id', 'id');
     }
     
+    public function complaints(){
+        return $this->hasMany(Complaint::class, 'merchant_id', 'id');
+    }
+    
     public function getLogoAttribute($value){
         if(!$value){
             return null;

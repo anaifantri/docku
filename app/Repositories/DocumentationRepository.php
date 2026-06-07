@@ -14,7 +14,7 @@ class DocumentationRepository
         return Documentation::select($fields)->with('merchant')->with('user')->findOrFail($id);
     }
 
-    public function getByNumber(int $number, array $fields){
+    public function getByNumber(string $number, array $fields){
         return Documentation::select($fields)->with('merchant')->with('user')->where('shipping_number', $number)->first();
     }
 
